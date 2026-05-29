@@ -1,0 +1,45 @@
+app:
+  name: multi-platform-ai-cs
+  data_dir: ./data
+  log_dir: ./logs
+
+ui:
+  enabled: true
+
+ai:
+  provider: openai_compatible  # openai_compatible | dify
+  base_url: https://api.openai.com/v1
+  model: gpt-4.1-mini
+  api_key_env: OPENAI_API_KEY
+  # Dify config (when provider=dify)
+  # chat_api_url: https://api.dify.ai/v1/chat-messages
+  # workflow_api_url: https://api.dify.ai/v1/workflows/run
+  # file_upload_url: https://api.dify.ai/v1/files/upload
+  # dify_api_key_env: DIFY_API_KEY
+  # dify_vision_api_key_env: DIFY_VISION_API_KEY
+
+capture:
+  default_mode: playwright
+  browser_user_data_dir: ./data/browser_profiles
+
+platforms:
+  pinduoduo:
+    enabled: true
+    mode: playwright
+    login_url: https://mms.pinduoduo.com/chat-merchant/index.html
+
+  qianniu:
+    enabled: true
+    mode: rpa_screenshot
+    login_url: ""
+
+  jingmai:
+    enabled: true
+    mode: playwright
+    login_url: ""
+
+  feige:
+    enabled: true
+    mode: official_api
+    app_key: ""
+    app_secret_env: FEIGE_APP_SECRET

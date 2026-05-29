@@ -1,0 +1,31 @@
+# Core dependencies
+pydantic>=2.7
+pydantic-settings>=2.2
+pyyaml>=6.0
+loguru>=0.7
+sqlalchemy>=2.0
+aiosqlite>=0.19
+aiohttp>=3.9
+requests>=2.32
+websockets>=12.0
+playwright>=1.45
+openai>=1.40
+tenacity>=8.2
+python-dotenv>=1.0
+cryptography>=42.0
+pillow>=10.0
+pyperclip>=1.8
+pytest>=8.0
+pytest-asyncio>=0.23
+
+# Windows UI
+# PySide6[webengine]>=6.7
+
+# RPA (optional)
+# clicknium>=0.1.0
+
+# Knowledge/Docs (optional)
+# jieba>=0.42
+# pypdf>=4.0
+# python-docx>=1.1
+# openpyxl>=3.1

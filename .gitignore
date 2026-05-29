@@ -1,0 +1,32 @@
+# Environment and secrets
+.env
+config.yaml
+
+# Data and logs
+data/
+logs/
+*.db
+*.sqlite
+
+# Browser profiles
+browser_profiles/
+screenshots/
+
+# Research repos
+research/repos/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

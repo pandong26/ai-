@@ -1,0 +1,23 @@
+[project]
+name = "multi-platform-ai-cs"
+version = "0.1.0"
+description = "多平台AI客服系统 - 支持千牛、京麦、飞鸽、拼多多"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+
+[project.optional-dependencies]
+ui = ["PySide6[webengine]>=6.7"]
+rpa = ["clicknium>=0.1.0"]
+knowledge = ["jieba>=0.42", "pypdf>=4.0", "python-docx>=1.1", "openpyxl>=3.1"]
+all = [
+    "PySide6[webengine]>=6.7",
+    "clicknium>=0.1.0",
+    "jieba>=0.42",
+    "pypdf>=4.0",
+    "python-docx>=1.1",
+    "openpyxl>=3.1",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
